@@ -4,7 +4,7 @@ A lightweight browser prototype for the BMCH purchase workflow.
 
 ## Open it
 
-Open `index.html` in a modern browser. No dependencies or build step are needed. Demo sign-ins are `master` / `master123`, `store` / `store123`, and `accounts` / `accounts123`. Master Admin can create additional logins and assign roles in **User Management**.
+Open `index.html` in a modern browser. No dependencies or build step are needed. Master Admin can create additional logins and assign roles in **User Management**.
 
 ## Workflow
 
@@ -14,6 +14,10 @@ Open `index.html` in a modern browser. No dependencies or build step are needed.
 4. **Master Admin** can switch between the role workspaces, manage work orders and logins, view all activity, and export the register.
 
 The prototype saves records in browser local storage and includes sample orders. Use **Export CSV** to download the register.
+
+## Security status
+
+This version is a browser prototype and is not safe to expose as a live public website. Passwords, role assignments, and business records are present in client-side code or browser storage; a user can inspect or change them. An inactivity timeout reduces risk on an unattended screen, but it does not make client-side permissions secure.
 
 ## Before real use
 
