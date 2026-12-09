@@ -28,3 +28,7 @@ This is a front-end prototype: demo passwords and records are stored in browser 
 The interface, styles, and application logic are separated into `index.html`, `styles.css`, and `app.js`. Large work order, GRN, bill, print, and stock registers paginate in batches of 50 rows so the browser lays out a smaller table at a time. Search remains available across the full register.
 
 Records are still stored as one JSON value in this browser’s local storage. That storage is synchronous, limited, and not shared across users or devices. Pagination reduces table rendering work, but long-term multi-user use still needs a server-side database and API; local storage should not be treated as an unlimited records store.
+
+## Audit trail
+
+Audit events include a timestamp, actor name and login, actor role, workspace role, event category, linked record reference when present, and action details. The history can be searched and exported to CSV. Because this prototype keeps the audit log in browser local storage, it is not tamper-proof; a production audit record needs server-side append-only storage and access controls.
